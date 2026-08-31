@@ -1,0 +1,17 @@
+[
+    {
+        "usuario_id": "U001",
+        "producto": "P001",
+        "cantidad": 2
+    },
+    {
+        "usuario_id": "U002",
+        "producto": "P002",
+        "cantidad": 1
+    },
+    {
+        "usuario_id": "U003",
+        "producto": "P003",
+        "cantidad": 1
+    }
+]

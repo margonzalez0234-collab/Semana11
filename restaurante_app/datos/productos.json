@@ -1,0 +1,29 @@
+[
+    {
+        "nombre": "P001",
+        "precio": 15.50,
+        "descripcion": "Descripcion del producto 1",
+        "tipo": "PEDIDO",
+        "disponible":false,
+        "existente": 2
+
+    },
+    {
+        "nombre": "P002",
+        "precio": 20.25,
+        "descripcion": "Descricion del producto 2",
+        "tipo": "PEDIDO",
+        "disponible":true,
+        "existente":4
+
+    },
+    {
+        "nombre": "P003",
+        "precio": 5.50 ,
+        "descripcion": "Descripcion del producto 3",
+        "tipo":"PEDIDO",
+        "disponible":false,
+        "existente":1
+
+    }
+]
